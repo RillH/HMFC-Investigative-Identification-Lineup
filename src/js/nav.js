@@ -1,6 +1,8 @@
-const BASE = "/HMFC-Investigative-Identification-Lineup/";
+const BASE = window.location.hostname === "rillh.github.io"
+  ? "/HMFC-Investigative-Identification-Lineup/";
+  : "/";
 // for local use, use YOUR repo filepath
-// const BASE = "YOUR_FILEPATH_HERE/HMFC-Investigative-Identification-Lineup/";
+// const BASE = "YOUR_REPO_LOCATION/HMFC-Investigative-Identification-Lineup/";
 
 class myNav extends HTMLElement {
   connectedCallback() {

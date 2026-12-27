@@ -1,0 +1,203 @@
+/* getting font */
+@font-face {
+  font-family: "zai Consul Polish Typewriter";
+  src: url("../assets/fonts/zai_ConsulPolishTypewriter.ttf");
+}
+
+html, body {
+  overflow-y: auto;
+  min-height: 100%;
+}
+
+/* body format */
+body
+{
+  position: fixed;
+  inset: 0;
+  padding: 25px;
+  background-color: #C8BfBA;
+  color: #423643;
+  font-size: 25px;
+  font-family: "zai Consul Polish Typewriter", sans-serif;
+}
+
+/* CRT SCREEN OVERLAY */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+
+  background:
+    /* Screen vignette */
+    radial-gradient(
+      ellipse at center,
+      transparent 50%,
+      rgba(0, 0, 0, 0.55) 100%
+    ),
+
+    /* Horizontal scanlines */
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      rgba(0, 0, 0, 0.12) 1px,
+      transparent 3px,
+      transparent 4px
+    ),
+
+    /* RGB distortion */
+    linear-gradient(
+      90deg,
+      rgba(255, 0, 0, 0.035),
+      rgba(0, 255, 0, 0.015),
+      rgba(0, 0, 255, 0.035)
+    );
+
+  background-size:
+    100% 100%,
+    100% 100%,
+    4px 100%;
+
+  animation: crt-flicker 0.15s infinite;
+}
+
+/* SCREEN FLICKER */
+@keyframes crt-flicker {
+  0% {
+    opacity: 0.97;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.98;
+  }
+}
+
+/* PHOSPHOR GLOW */
+body {
+  text-shadow:
+    0 0 1px currentColor,
+    0 0 2px currentColor;
+}
+
+/* OPTIONAL: GLOW ON LINKS */
+a {
+  text-shadow:
+    0 0 2px currentColor,
+    0 0 5px currentColor;
+}
+
+/* DARK MODE */
+.dark-mode {
+  background-color: #423643;
+  color: #C8BfBA;
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  body::after {
+    animation: none;
+  }
+}
+
+
+/* these fonts look like ass bold imo */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: normal;
+}
+
+/* Making sliders (for darkmode toggle) */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #C8BfBA;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #423643;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #C8BfBA;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Nav format */
+nav {
+  background-color: inherit;
+}
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+nav ul li {
+  float: left;
+}
+nav ul li a {
+  display: block;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  color: inherit;
+}
+nav ul li a:hover
+{
+  background-color: gray;
+}
+nav ul li:last-child {
+  float: right;
+  display: flex;
+  align-items: center;
+  height: 48px;
+  padding: 0 16px;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 20px;
+}
+
+.column {
+  flex: 1 1 300px;
+}
