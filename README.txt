@@ -5,7 +5,7 @@ Here is the template for pages:
   <head>
     <meta charset = "UTF-8">
     <title>NAME_HERE</title>
-    <link rel = "stylesheet" href = "../css/silk_cache.css">
+    <link rel = "stylesheet" href = "../css/style.css">
     <script src = "../js/nav.js" defer></script>
   </head>
   <body>
