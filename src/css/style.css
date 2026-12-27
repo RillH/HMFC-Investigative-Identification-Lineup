@@ -4,18 +4,102 @@
   src: url("../assets/fonts/zai_ConsulPolishTypewriter.ttf");
 }
 
+html, body {
+  overflow-y: auto;
+  min-height: 100%;
+}
+
 /* body format */
 body
 {
+  position: fixed;
+  inset: 0;
   padding: 25px;
   background-color: #C8C6BA;
   color: #363843;
   font-size: 25px;
   font-family: "zai Consul Polish Typewriter", sans-serif;
 }
+
+/* CRT SCREEN OVERLAY */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+
+  background:
+    /* Screen vignette */
+    radial-gradient(
+      ellipse at center,
+      transparent 50%,
+      rgba(0, 0, 0, 0.55) 100%
+    ),
+
+    /* Horizontal scanlines */
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0px,
+      rgba(0, 0, 0, 0.12) 1px,
+      transparent 3px,
+      transparent 4px
+    ),
+
+    /* RGB distortion */
+    linear-gradient(
+      90deg,
+      rgba(255, 0, 0, 0.035),
+      rgba(0, 255, 0, 0.015),
+      rgba(0, 0, 255, 0.035)
+    );
+
+  background-size:
+    100% 100%,
+    100% 100%,
+    4px 100%;
+
+  animation: crt-flicker 0.15s infinite;
+}
+
+/* SCREEN FLICKER */
+@keyframes crt-flicker {
+  0% {
+    opacity: 0.97;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.98;
+  }
+}
+
+/* PHOSPHOR GLOW */
+body {
+  text-shadow:
+    0 0 1px currentColor,
+    0 0 2px currentColor;
+}
+
+/* OPTIONAL: GLOW ON LINKS */
+a {
+  text-shadow:
+    0 0 2px currentColor,
+    0 0 5px currentColor;
+}
+
+/* DARK MODE */
 .dark-mode {
   background-color: #363843;
   color: #C8C6BA;
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+  body::after {
+    animation: none;
+  }
 }
 
 /* these fonts look like ass bold imo */
