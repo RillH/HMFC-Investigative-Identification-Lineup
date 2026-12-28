@@ -1,0 +1,80 @@
+/* entity list formatting */
+main ul li a
+{
+  text-decoration: none;
+  color: inherit;
+}
+
+ul li a:hover
+{
+  background-color: gray;
+}
+
+.custom-bullets {
+  list-style: none;
+  padding-left: 0;
+}
+
+.custom-bullets li {
+  position: relative;
+  padding-left: 50px;
+  margin-bottom: 10px;
+  line-height: 50px;
+}
+
+.custom-bullets li::before {
+  content: "";
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 50px;
+  height: 50px;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+/* light mode icons */
+.icon-avs::before {
+  background-image: url(../img/icons/hmfc-icons_angelica_light.png);
+}
+.icon-cel::before {
+  background-image: url(../img/icons/hmfc-icons_celan_light.png);
+}
+.icon-oph::before {
+  background-image: url(../img/icons/hmfc-icons_ophanova_light.png);
+}
+.icon-prx::before {
+  background-image: url(../img/icons/hmfc-icons_proxy_light.png);
+}
+.icon-rio::before {
+  background-image: url(../img/icons/hmfc-icons_rio_light.png);
+}
+.icon-sc::before {
+  background-image: url(../img/icons/hmfc-icons_silk_light.png);
+}
+.icon-yht::before {
+  background-image: url(../img/icons/hmfc-icons_yhtill_light.png);
+}
+
+/* dark mode icons */
+.dark-mode .icon-avs::before {
+  background-image: url(../img/icons/hmfc-icons_angelica_dark.png);
+}
+.dark-mode .icon-cel::before {
+  background-image: url(../img/icons/hmfc-icons_celan_dark.png);
+}
+.dark-mode .icon-oph::before {
+  background-image: url(../img/icons/hmfc-icons_ophanova_dark.png);
+}
+.dark-mode .icon-prx::before {
+  background-image: url(../img/icons/hmfc-icons_proxy_dark.png);
+}
+.dark-mode .icon-rio::before {
+  background-image: url(../img/icons/hmfc-icons_rio_dark.png);
+}
+.dark-mode .icon-sc::before {
+  background-image: url(../img/icons/hmfc-icons_silk_dark.png);
+}
+.dark-mode .icon-yht::before {
+  background-image: url(../img/icons/hmfc-icons_yhtill_dark.png);
+}
