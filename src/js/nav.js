@@ -13,7 +13,7 @@ class myNav extends HTMLElement {
           <li><a href = "${BASE}src/pages/entity_list.html">Entities</a></li>
           <li>
             <label class="switch">
-              <input type="checkbox" id = "darkmode-toggle" checked>
+              <input type="checkbox" id = "darkmode-toggle">
               <span class="slider"></span>
             </label>
           </li>
