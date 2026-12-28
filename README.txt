@@ -37,7 +37,7 @@ Here is the template for pages:
           <div class = "column">Relatives</div>
           <div class = "column">
             RELATIVE_1_HERE (RELATIONSHIP_AND_ADDITIONAL_INFO_HERE)<br>
-            RELATIVE_1_HERE (RELATIONSHIP_AND_ADDITIONAL_INFO_HERE)
+            RELATIVE_2_HERE (RELATIONSHIP_AND_ADDITIONAL_INFO_HERE)
           </div>
         </div>
 
