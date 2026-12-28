@@ -4,6 +4,11 @@
   src: url("../assets/fonts/zai_ConsulPolishTypewriter.ttf");
 }
 
+@font-face {
+  font-family: "barcelona Regular";
+  src: url("../assets/fonts/barcelona Demo.otf");
+}
+
 html, body {
   overflow-y: auto;
   min-height: 100%;
@@ -201,4 +206,9 @@ nav ul li:last-child {
 
 .column {
   flex: 1 1 300px;
+}
+
+.silk_cache {
+  font-size: 36px;
+  font-family: "barcelona Regular";
 }
