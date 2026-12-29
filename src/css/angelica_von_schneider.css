@@ -3,6 +3,21 @@
   font-family: "Misteri Caps";
   src: url("../assets/fonts/Misteri Caps.ttf");
 }
+body
+{
+  background-color: #C8BfBA;
+  color: #4c374e;
+}
+
+/* DARK MODE */
+.dark-mode {
+  background-color: #423643;
+  color: #C8BfBA;
+}
+
+.slider {
+  background-color: #C8BfBA;
+}
 
 .angelica_von_schneider {
   font-size: 36px;
