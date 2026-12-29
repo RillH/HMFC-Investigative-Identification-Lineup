@@ -6,7 +6,7 @@
 
 @font-face {
   font-family: "Misteri Caps";
-  src: url("../assets/fonts/barcelona Demo.otf");
+  src: url("../assets/fonts/Misteri Caps.ttf");
 }
 
 html, body {
@@ -21,7 +21,7 @@ body
   inset: 0;
   padding: 25px;
   background-color: #C8BfBA;
-  color: #3b233d;
+  color: #4c374e;
   font-size: 25px;
   font-family: "zai Consul Polish Typewriter", sans-serif;
 }
@@ -208,7 +208,7 @@ nav ul li:last-child {
   flex: 1 1 300px;
 }
 
-.silk_cache {
+.angelica_von_schneider {
   font-size: 36px;
   font-family: "Misteri Caps";
 }
