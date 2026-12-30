@@ -123,11 +123,6 @@ Here is the template for pages:
         </div>
 
         <div>
-          <h2>Inspo</h2>
-          <p>INSPO_HERE</p>
-        </div>
-
-        <div>
           <h2>Gallery</h2>
           <img src = "../img/IMAGE_FILEPATH_AND_EXTENSION_HERE">
         </div>
